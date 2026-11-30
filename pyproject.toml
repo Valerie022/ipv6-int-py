@@ -1,0 +1,14 @@
+[project]
+name = "ipv6-int-py"
+version = "0.1.0"
+description = "Turn IPv6 addresses into 128-bit integers and back."
+requires-python = ">=3.10"
+dependencies = []
+readme = "README.md"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
